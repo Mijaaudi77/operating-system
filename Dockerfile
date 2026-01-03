@@ -1,4 +1,4 @@
-FROM debian:bullseye
+FROM debian:13.2
 
 # Set shell
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
